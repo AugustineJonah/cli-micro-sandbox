@@ -5,9 +5,7 @@ cli project
 <!-- docs:deployment:1c66e71a -->
 ## Deployment
 
-A deployment should start from a tagged and tested revision.
+The process below describes the usual rollout for cli-micro-sandbox.
 
-cli project
-
-- Verify the service after restart.
+- Build the artifact from the tagged revision.
 <!-- /docs:deployment:1c66e71a -->
